@@ -1,1 +1,16 @@
-ecommerce managment code
+# Gestionale E-Commerce (Python)
+
+Semplice gestionale e-commerce da riga di comando scritto in Python 3 usando solo la libreria standard, con persistenza automatica dei dati su file JSON.
+
+## Funzionalità
+- **Catalogo prodotti:** inserimento, ricerca per SKU/nome/categoria, aggiornamento prezzi e scorte con soglia di riordino.
+- **Gestione ordini:** verifica disponibilità prima della conferma, applicazione codici sconto (`BENVENUTO10`, `PROMO20`), calcolo automatico di IVA (22%) e spese di spedizione (gratuite da €100,00 di imponibile scontato).
+- **Workflow stati:** `in_attesa`, `pagato`, `spedito`, `annullato` (l'annullamento ripristina automaticamente le scorte a magazzino).
+- **Reportistica:** fatturato totale, IVA, scontrino medio, conteggio ordini per stato e avvisi per articoli sotto soglia.
+
+## Requisiti
+- Python 3.8 o superiore (nessuna libreria esterna richiesta).
+
+## Avvio rapido
+```bash
+python ecommerce.py
